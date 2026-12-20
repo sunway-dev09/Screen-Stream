@@ -1,0 +1,17 @@
+[package]
+name = "screenview"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts", "wayland", "x11"] }
+tungstenite = { version = "0.24", features = ["rustls-tls-webpki-roots"] }
+openh264 = "0.6"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

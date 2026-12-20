@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0E1020</color>
+    <color name="surface">#171A30</color>
+    <color name="field">#10122A</color>
+    <color name="border">#2A2E4D</color>
+    <color name="text">#F2F3FA</color>
+    <color name="muted">#9A9EC0</color>
+    <color name="hint">#5A5F8A</color>
+    <color name="accent">#22D3EE</color>
+    <color name="on_accent">#08101C</color>
+    <color name="danger">#F87171</color>
+    <color name="live_bg">#0F2F3A</color>
+    <color name="ripple">#33FFFFFF</color>
+</resources>
